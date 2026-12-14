@@ -1,0 +1,8 @@
+CONTROL DE TRANSPORTE - HTML SIN INSTALACION
+Extraer la carpeta completa al USB. Abrir index.html con Chrome o Edge.
+Seleccionar los dos Excel, indicar fecha, generar, revisar y descargar el Excel.
+No requiere Internet, EXE, Node, Java, Electron ni servidor.
+Conservar la carpeta vendor y los demas archivos junto a index.html.
+Los archivos se procesan en memoria: guardar el Excel antes de cerrar.
+Las preferencias dependen del navegador de cada PC; no viajan necesariamente con el USB.
+Los libros grandes pueden pausar brevemente la pantalla durante la lectura.

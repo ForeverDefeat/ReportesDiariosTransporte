@@ -1,0 +1,19 @@
+test-output/
+*.log
+.DS_Store
+node_modules/
+*.xlsx
+*.xls
+*.xlsm
+*.jks
+*.keystore
+releases/
+
+# Datos privados de cada usuario
+*.csv
+!plantilla_tarifario.csv
+private/
+Datos/
+*.zip
+*.tar.gz
+.github-export/
